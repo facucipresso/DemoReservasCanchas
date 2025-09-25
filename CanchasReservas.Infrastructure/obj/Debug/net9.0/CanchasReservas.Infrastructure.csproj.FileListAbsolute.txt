@@ -1,0 +1,17 @@
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Infrastructure.deps.json
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Infrastructure.runtimeconfig.json
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Infrastructure.dll
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Infrastructure.pdb
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Domain.dll
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\bin\Debug\net9.0\CanchasReservas.Domain.pdb
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.AssemblyInfo.cs
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasR.85D3C7F3.Up2Date
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.dll
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\refint\CanchasReservas.Infrastructure.dll
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.pdb
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\CanchasReservas.Infrastructure.genruntimeconfig.cache
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Infrastructure\obj\Debug\net9.0\ref\CanchasReservas.Infrastructure.dll

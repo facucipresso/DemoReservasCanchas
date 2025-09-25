@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "CanchasReservas.Domain/1.0.0": {
+        "runtime": {
+          "CanchasReservas.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CanchasReservas.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
