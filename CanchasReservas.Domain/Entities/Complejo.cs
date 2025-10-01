@@ -15,7 +15,7 @@ namespace CanchasReservas.Domain.Entities
         public string Descripcion { get; set; } = null!;
         public string Direccion { get; set; } = null!;
         public string Telefono { get; set; } = null!;
-        public Servicio Servicios { get; set; }
+        //public Servicio Servicios { get; set; }
 
         // Foreign Key
         public int IdUsuario { get; set; }
@@ -24,14 +24,17 @@ namespace CanchasReservas.Domain.Entities
         // Relaciones
         public ICollection<Cancha> Canchas { get; set; } = new List<Cancha>();
 
+        // Relacion con tabla intermedia complejoServicio
+        public ICollection<ComplejoServicio> ComplejoServicios { get; set; } = new List<ComplejoServicio>();
+
 
         //[Flags]
-        public enum Servicio
+        /*public enum Servicio
         {
             Ninguno = 0,
             Vestuario = 1,
             Estacionamiento = 2,
             Buffet = 3
-        }
+        }*/
     }
 }

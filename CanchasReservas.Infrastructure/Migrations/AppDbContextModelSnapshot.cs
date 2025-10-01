@@ -72,9 +72,6 @@ namespace CanchasReservas.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
-                    b.Property<int>("Servicios")
-                        .HasColumnType("integer");
-
                     b.Property<string>("Telefono")
                         .IsRequired()
                         .HasColumnType("text");
@@ -84,6 +81,21 @@ namespace CanchasReservas.Infrastructure.Migrations
                     b.HasIndex("IdUsuario");
 
                     b.ToTable("Complejos");
+                });
+
+            modelBuilder.Entity("CanchasReservas.Domain.Entities.ComplejoServicio", b =>
+                {
+                    b.Property<int>("IdComplejo")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("IdServicio")
+                        .HasColumnType("integer");
+
+                    b.HasKey("IdComplejo", "IdServicio");
+
+                    b.HasIndex("IdServicio");
+
+                    b.ToTable("ComplejoServicios");
                 });
 
             modelBuilder.Entity("CanchasReservas.Domain.Entities.Reserva", b =>
@@ -116,6 +128,23 @@ namespace CanchasReservas.Infrastructure.Migrations
                     b.HasIndex("IdUsuario");
 
                     b.ToTable("Reservas");
+                });
+
+            modelBuilder.Entity("CanchasReservas.Domain.Entities.Servicio", b =>
+                {
+                    b.Property<int>("IdServicio")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("IdServicio"));
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("IdServicio");
+
+                    b.ToTable("Servicios");
                 });
 
             modelBuilder.Entity("CanchasReservas.Domain.Entities.Usuario", b =>
@@ -176,6 +205,25 @@ namespace CanchasReservas.Infrastructure.Migrations
                     b.Navigation("Usuario");
                 });
 
+            modelBuilder.Entity("CanchasReservas.Domain.Entities.ComplejoServicio", b =>
+                {
+                    b.HasOne("CanchasReservas.Domain.Entities.Complejo", "Complejo")
+                        .WithMany("ComplejoServicios")
+                        .HasForeignKey("IdComplejo")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("CanchasReservas.Domain.Entities.Servicio", "Servicio")
+                        .WithMany("ComplejoServicios")
+                        .HasForeignKey("IdServicio")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Complejo");
+
+                    b.Navigation("Servicio");
+                });
+
             modelBuilder.Entity("CanchasReservas.Domain.Entities.Reserva", b =>
                 {
                     b.HasOne("CanchasReservas.Domain.Entities.Cancha", "Cancha")
@@ -203,6 +251,13 @@ namespace CanchasReservas.Infrastructure.Migrations
             modelBuilder.Entity("CanchasReservas.Domain.Entities.Complejo", b =>
                 {
                     b.Navigation("Canchas");
+
+                    b.Navigation("ComplejoServicios");
+                });
+
+            modelBuilder.Entity("CanchasReservas.Domain.Entities.Servicio", b =>
+                {
+                    b.Navigation("ComplejoServicios");
                 });
 
             modelBuilder.Entity("CanchasReservas.Domain.Entities.Usuario", b =>

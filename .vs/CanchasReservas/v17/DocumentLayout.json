@@ -3,24 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|solutionrelative:canchasreservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|solutionrelative:canchasreservas.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|solutionrelative:canchasreservas.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.infrastructure\\canchasreservas.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|solutionrelative:canchasreservas.infrastructure\\canchasreservas.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.domain\\entities\\complejo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|solutionrelative:canchasreservas.domain\\entities\\complejo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.domain\\entities\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|solutionrelative:canchasreservas.domain\\entities\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.domain\\entities\\complejoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|solutionrelative:canchasreservas.domain\\entities\\complejoservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.domain\\entities\\cancha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A07DA11-DE03-443F-A89D-218919796760}|CanchasReservas.Domain\\CanchasReservas.Domain.csproj|solutionrelative:canchasreservas.domain\\entities\\cancha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.infrastructure\\migrations\\20250925004842_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|solutionrelative:canchasreservas.infrastructure\\migrations\\20250925004842_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|solutionrelative:canchasreservas.infrastructure\\persistance\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.infrastructure\\canchasreservas.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6E798302-FD8C-4D8B-9201-A027FF9515C4}|CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj|solutionrelative:canchasreservas.infrastructure\\canchasreservas.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|solutionrelative:canchasreservas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|c:\\users\\facuc\\onedrive\\escritorio\\aus\\aus 3er a\u00F1o\\2do cuatrimestre\\seminario i (guimpel)\\canchasreservas\\canchasreservas.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7FEC287F-83D4-481B-9B5E-3E162BFA40EB}|CanchasReservas.Api\\CanchasReservas.Api.csproj|solutionrelative:canchasreservas.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +50,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "20251001192309_AddComplejoServicioRelacion.cs",
+              "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs",
+              "RelativeDocumentMoniker": "CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs",
+              "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs",
+              "RelativeToolTip": "CanchasReservas.Infrastructure\\Migrations\\20251001192309_AddComplejoServicioRelacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:23:09.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComplejoServicio.cs",
+              "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\ComplejoServicio.cs",
+              "RelativeDocumentMoniker": "CanchasReservas.Domain\\Entities\\ComplejoServicio.cs",
+              "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\ComplejoServicio.cs",
+              "RelativeToolTip": "CanchasReservas.Domain\\Entities\\ComplejoServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:47:57.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Complejo.cs",
+              "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Complejo.cs",
+              "RelativeDocumentMoniker": "CanchasReservas.Domain\\Entities\\Complejo.cs",
+              "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Complejo.cs",
+              "RelativeToolTip": "CanchasReservas.Domain\\Entities\\Complejo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:27:12.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cancha.cs",
+              "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Cancha.cs",
+              "RelativeDocumentMoniker": "CanchasReservas.Domain\\Entities\\Cancha.cs",
+              "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Cancha.cs",
+              "RelativeToolTip": "CanchasReservas.Domain\\Entities\\Cancha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:25:05.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "CanchasReservas.Api\\Properties\\launchSettings.json",
@@ -42,25 +114,24 @@
               "RelativeToolTip": "CanchasReservas.Api\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-25T12:46:49.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-25T12:46:49.367Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Api\\Program.cs",
               "RelativeDocumentMoniker": "CanchasReservas.Api\\Program.cs",
               "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Api\\Program.cs",
               "RelativeToolTip": "CanchasReservas.Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBwAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-25T12:39:31.486Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "20250925004842_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Migrations\\20250925004842_InitialCreate.cs",
               "RelativeDocumentMoniker": "CanchasReservas.Infrastructure\\Migrations\\20250925004842_InitialCreate.cs",
@@ -73,20 +144,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Servicio.cs",
+              "RelativeDocumentMoniker": "CanchasReservas.Domain\\Entities\\Servicio.cs",
+              "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Domain\\Entities\\Servicio.cs",
+              "RelativeToolTip": "CanchasReservas.Domain\\Entities\\Servicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:23:31.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Persistance\\AppDbContext.cs",
               "RelativeDocumentMoniker": "CanchasReservas.Infrastructure\\Persistance\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\Persistance\\AppDbContext.cs",
               "RelativeToolTip": "CanchasReservas.Infrastructure\\Persistance\\AppDbContext.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAoAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwEIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-25T00:09:46.223Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "CanchasReservas.Infrastructure.csproj",
               "DocumentMoniker": "C:\\Users\\facuc\\OneDrive\\Escritorio\\AUS\\Aus 3er a\u00F1o\\2do cuatrimestre\\Seminario I (Guimpel)\\CanchasReservas\\CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj",
               "RelativeDocumentMoniker": "CanchasReservas.Infrastructure\\CanchasReservas.Infrastructure.csproj",

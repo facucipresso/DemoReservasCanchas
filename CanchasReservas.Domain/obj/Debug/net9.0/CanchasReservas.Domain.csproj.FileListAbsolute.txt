@@ -9,3 +9,4 @@ C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I
 C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Domain\obj\Debug\net9.0\refint\CanchasReservas.Domain.dll
 C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Domain\obj\Debug\net9.0\CanchasReservas.Domain.pdb
 C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Domain\obj\Debug\net9.0\ref\CanchasReservas.Domain.dll
+C:\Users\facuc\OneDrive\Escritorio\AUS\Aus 3er año\2do cuatrimestre\Seminario I (Guimpel)\CanchasReservas\CanchasReservas.Domain\obj\Debug\net9.0\CanchasReservas.Domain.sourcelink.json

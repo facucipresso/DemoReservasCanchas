@@ -12,11 +12,13 @@ namespace CanchasReservas.Infrastructure.Persistance
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        // Estos son los dbsets, osea las tablas
+        // Estos dbsets, son las tablas que voy a mapear
         public DbSet<Usuario> Usuarios { get; set; }
         public DbSet<Complejo> Complejos { get; set; }
         public DbSet<Cancha> Canchas { get; set; }
         public DbSet<Reserva> Reservas { get; set; }
+        public DbSet<Servicio> Servicios { get; set; }
+        public DbSet<ComplejoServicio> ComplejoServicios { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -44,6 +46,20 @@ namespace CanchasReservas.Infrastructure.Persistance
                 .HasMany(u => u.Reservas)
                 .WithOne(c => c.Cancha)
                 .HasForeignKey(c => c.IdCancha);
+
+            modelBuilder.Entity<ComplejoServicio>()
+                .HasKey(cs => new {cs.IdComplejo, cs.IdServicio});
+
+            modelBuilder.Entity<ComplejoServicio>()
+                .HasOne(cs => cs.Complejo)
+                .WithMany(c => c.ComplejoServicios)
+                .HasForeignKey(cs => cs.IdComplejo);
+
+            modelBuilder.Entity<ComplejoServicio>()
+                .HasOne(cs => cs.Servicio)
+                .WithMany(cs => cs.ComplejoServicios)
+                .HasForeignKey(cs => cs.IdServicio);
+
         }
 
     }
